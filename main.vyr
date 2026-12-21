@@ -1,0 +1,7 @@
+task red() {
+    show "RED"
+}
+
+task blue() {
+    show "BLUE"
+}
