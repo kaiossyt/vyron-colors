@@ -1,7 +1,31 @@
-task red() {
-    show "RED"
+task red(value) {
+    show "\u001b[31m" + value + "\u001b[0m"
 }
 
-task blue() {
-    show "BLUE"
+task green(value) {
+    show "\u001b[32m" + value + "\u001b[0m"
+}
+
+task yellow(value) {
+    show "\u001b[33m" + value + "\u001b[0m"
+}
+
+task blue(value) {
+    show "\u001b[34m" + value + "\u001b[0m"
+}
+
+task magenta(value) {
+    show "\u001b[35m" + value + "\u001b[0m"
+}
+
+task cyan(value) {
+    show "\u001b[36m" + value + "\u001b[0m"
+}
+
+task white(value) {
+    show "\u001b[37m" + value + "\u001b[0m"
+}
+
+task reset() {
+    show "\u001b[0m"
 }
